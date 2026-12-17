@@ -1,0 +1,6 @@
+{
+  "name": "Eain Shin Ma — Family & Home Companion",
+  "description": "A household-scoped daily planner, MMK budget & home business ledger, Myanmar moms community, Safe Map, and bilingual AI Mom Assistant.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
